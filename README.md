@@ -103,4 +103,3 @@ _AIRFLOW_WWW_USER_PASSWORD=airflow
 - Create your first DAG in `dags/`
 - Explore Airflow UI connections and variables
 - Integrate with Kafka + Spark pipeline
-
