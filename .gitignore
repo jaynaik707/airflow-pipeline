@@ -1,0 +1,87 @@
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+unittests.cfg
+airflow-webserver.pid
+standalone_admin_password.txt
+webserver_config.py
+
+# Python virtual environment
+airflowvenv/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables
+.env
+.env.local
+
+# Airflow specific
+*.log
+*.pid
+*.err
+*.out
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Airflow local settings
+airflow_local_settings.py
+
+# Plugins - Keep the folder structure but ignore contents if needed
+# plugins/*
+# !plugins/.gitkeep
+
+# Config - if you want to ignore custom configs
+# config/*
+# !config/.gitkeep
+
+# Docker volumes
+postgres-db-volume/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+*.bak
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / pytest
+.pytest_cache/
+.tox/
+
+# Airflow 2.0+ specific
+scheduler_heartbeat.db
+
